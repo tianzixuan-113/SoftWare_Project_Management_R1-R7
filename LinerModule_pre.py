@@ -8,6 +8,8 @@ import pandas as pd
 import numpy as np
 import csv
 
+#修改LinerModule_pre.py-R3
+
 class StockDataset(Dataset):
     def __init__(self,data_path,size,isbin):
         self.data=[]

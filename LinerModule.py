@@ -11,6 +11,8 @@ import random
 from sklearn.preprocessing import StandardScaler
 from sklearn.preprocessing import MinMaxScaler
 
+#修改LinerModule.py-R3
+
 class StockDataset(Dataset):
     def __init__(self,data_path,size,isbin,datalength,istext=False):
         self.data=[]

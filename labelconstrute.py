@@ -13,6 +13,8 @@ from sklearn.preprocessing import MinMaxScaler
 import math
 import matplotlib.pyplot as plt
 
+#修改labelconstrute.py-R3
+
 # 设置中文显示
 plt.rcParams["font.family"] = ["SimHei", "WenQuanYi Micro Hei", "Heiti TC"]
 plt.rcParams["axes.unicode_minus"] = False  # 解决负号显示问题
